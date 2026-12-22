@@ -24,7 +24,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.7.0",
     "sass": "^1.107.1",
-    "vite": "^6.4.5",
+    "vite": "^6.4.6",
     "vitest": "^5.1.0"
   }
 }
